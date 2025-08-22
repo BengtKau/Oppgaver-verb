@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <title>Verb i Preteritum - Interaktiv Oppgave</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        .question { margin-bottom: 20px; }
+        input[type="text"] { padding: 5px; font-size: 16px; }
+        .feedback { margin-top: 5px; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>Verb i Preteritum - Interaktiv Oppgave (B1)</h1>
+    <p>Fyll inn riktig form av verbet i preteritum. Klikk utenfor feltet for å sjekke svaret.</p>
+    <form id="quizForm">
+
+        <div class="question">
+            <label>1. I går _____ vi fotballkamp i Oslo. <em>(å spille)</em></label><br>
+            <input type="text" id="answer0" onblur="checkAnswer(0)">
+            <div id="feedback0" class="feedback"></div>
+        </div>
+    
+        <div class="question">
+            <label>2. Hun _____ en bok hele ettermiddagen. <em>(å lese)</em></label><br>
+            <input type="text" id="answer1" onblur="checkAnswer(1)">
+            <div id="feedback1" class="feedback"></div>
+        </div>
+    
+        <div class="question">
+            <label>3. De _____ til Bergen med tog. <em>(å reise)</em></label><br>
+            <input type="text" id="answer2" onblur="checkAnswer(2)">
+            <div id="feedback2" class="feedback"></div>
+        </div>
+    
+        <div class="question">
+            <label>4. Jeg _____ middag til familien. <em>(å lage)</em></label><br>
+            <input type="text" id="answer3" onblur="checkAnswer(3)">
+            <div id="feedback3" class="feedback"></div>
+        </div>
+    
+        <div class="question">
+            <label>5. Vi _____ ikke hva vi skulle gjøre. <em>(å vite)</em></label><br>
+            <input type="text" id="answer4" onblur="checkAnswer(4)">
+            <div id="feedback4" class="feedback"></div>
+        </div>
+    
+        <div class="question">
+            <label>6. Han _____ hjemme fordi han var syk. <em>(å være)</em></label><br>
+            <input type="text" id="answer5" onblur="checkAnswer(5)">
+            <div id="feedback5" class="feedback"></div>
+        </div>
+    
+        <div class="question">
+            <label>7. Dere _____ mange fine bilder på turen. <em>(å ta)</em></label><br>
+            <input type="text" id="answer6" onblur="checkAnswer(6)">
+            <div id="feedback6" class="feedback"></div>
+        </div>
+    
+        <div class="question">
+            <label>8. Barna _____ høyt da de så klovnen. <em>(å le)</em></label><br>
+            <input type="text" id="answer7" onblur="checkAnswer(7)">
+            <div id="feedback7" class="feedback"></div>
+        </div>
+    
+        <div class="question">
+            <label>9. Jeg _____ mobilen min på bussen. <em>(å miste)</em></label><br>
+            <input type="text" id="answer8" onblur="checkAnswer(8)">
+            <div id="feedback8" class="feedback"></div>
+        </div>
+    
+        <div class="question">
+            <label>10. Vi _____ en ny venn på kurset. <em>(å møte)</em></label><br>
+            <input type="text" id="answer9" onblur="checkAnswer(9)">
+            <div id="feedback9" class="feedback"></div>
+        </div>
+    
+        <div class="question">
+            <label>11. Hun _____ en ny jobb i fjor. <em>(å få)</em></label><br>
+            <input type="text" id="answer10" onblur="checkAnswer(10)">
+            <div id="feedback10" class="feedback"></div>
+        </div>
+    
+        <div class="question">
+            <label>12. Vi _____ til sent på kvelden. <em>(å jobbe)</em></label><br>
+            <input type="text" id="answer11" onblur="checkAnswer(11)">
+            <div id="feedback11" class="feedback"></div>
+        </div>
+    
+        <div class="question">
+            <label>13. Han _____ en film på kino. <em>(å se)</em></label><br>
+            <input type="text" id="answer12" onblur="checkAnswer(12)">
+            <div id="feedback12" class="feedback"></div>
+        </div>
+    
+        <div class="question">
+            <label>14. Jeg _____ en e-post til læreren. <em>(å skrive)</em></label><br>
+            <input type="text" id="answer13" onblur="checkAnswer(13)">
+            <div id="feedback13" class="feedback"></div>
+        </div>
+    
+        <div class="question">
+            <label>15. De _____ på døren klokka åtte. <em>(å banke)</em></label><br>
+            <input type="text" id="answer14" onblur="checkAnswer(14)">
+            <div id="feedback14" class="feedback"></div>
+        </div>
+    
+        <div class="question">
+            <label>16. Hun _____ en kopp kaffe. <em>(å drikke)</em></label><br>
+            <input type="text" id="answer15" onblur="checkAnswer(15)">
+            <div id="feedback15" class="feedback"></div>
+        </div>
+    
+        <div class="question">
+            <label>17. Vi _____ på biblioteket. <em>(å studere)</em></label><br>
+            <input type="text" id="answer16" onblur="checkAnswer(16)">
+            <div id="feedback16" class="feedback"></div>
+        </div>
+    
+        <div class="question">
+            <label>18. Han _____ til meg i går. <em>(å ringe)</em></label><br>
+            <input type="text" id="answer17" onblur="checkAnswer(17)">
+            <div id="feedback17" class="feedback"></div>
+        </div>
+    
+        <div class="question">
+            <label>19. Barna _____ i parken. <em>(å leke)</em></label><br>
+            <input type="text" id="answer18" onblur="checkAnswer(18)">
+            <div id="feedback18" class="feedback"></div>
+        </div>
+    
+        <div class="question">
+            <label>20. Jeg _____ en ny bok i går. <em>(å kjøpe)</em></label><br>
+            <input type="text" id="answer19" onblur="checkAnswer(19)">
+            <div id="feedback19" class="feedback"></div>
+        </div>
+    
+        <div class="question">
+            <label>21. Hun _____ til skolen. <em>(å gå)</em></label><br>
+            <input type="text" id="answer20" onblur="checkAnswer(20)">
+            <div id="feedback20" class="feedback"></div>
+        </div>
+    
+        <div class="question">
+            <label>22. Vi _____ med venner i helgen. <em>(å være)</em></label><br>
+            <input type="text" id="answer21" onblur="checkAnswer(21)">
+            <div id="feedback21" class="feedback"></div>
+        </div>
+    
+        <div class="question">
+            <label>23. Han _____ bilen sin i går. <em>(å vaske)</em></label><br>
+            <input type="text" id="answer22" onblur="checkAnswer(22)">
+            <div id="feedback22" class="feedback"></div>
+        </div>
+    
+        <div class="question">
+            <label>24. Jeg _____ en gave til henne. <em>(å gi)</em></label><br>
+            <input type="text" id="answer23" onblur="checkAnswer(23)">
+            <div id="feedback23" class="feedback"></div>
+        </div>
+    
+        <div class="question">
+            <label>25. De _____ på ferie i sommer. <em>(å dra)</em></label><br>
+            <input type="text" id="answer24" onblur="checkAnswer(24)">
+            <div id="feedback24" class="feedback"></div>
+        </div>
+    
+    </form>
+    <script>
+        const correctAnswers = ['spilte', 'leste', 'reiste', 'lagde', 'visste', 'var', 'tok', 'lo', 'mistet', 'møtte', 'fikk', 'jobbet', 'så', 'skrev', 'banket', 'drakk', 'studerte', 'ringte', 'lekte', 'kjøpte', 'gikk', 'var', 'vasket', 'ga', 'dro'];
+        function checkAnswer(index) {
+            const input = document.getElementById("answer" + index);
+            const feedback = document.getElementById("feedback" + index);
+            const userAnswer = input.value.trim().toLowerCase();
+            const correct = correctAnswers[index].toLowerCase();
+            if (userAnswer === correct) {
+                feedback.textContent = "✅ Riktig!";
+                feedback.style.color = "green";
+            } else {
+                feedback.textContent = "❌ Feil. Riktig svar: " + correctAnswers[index];
+                feedback.style.color = "red";
+            }
+        }
+    </script>
+</body>
+</html>
